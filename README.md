@@ -4,11 +4,11 @@
 
 **Fling Things and People — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Fling Things and People Screenshot](https://robloxdatabase.com/wp-content/uploads/2024/12/Fling-Things-and-People-Script-1024x537.png)](./guides/install.md)
+[![Fling Things and People Screenshot](https://robloxdatabase.com/wp-content/uploads/2024/12/Fling-Things-and-People-Script-1024x537.png)](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script)
 
-[![Fling Things and People Setup Banner](./assets/window-x64.svg)](./guides/install.md)
+[![Fling Things and People Setup Banner](./assets/window-x64.svg)](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script)
 
-### [**Open Fling Things and People Setup & Download Portal (v1.8.5 Windows x64)**](./guides/install.md)
+### [**Open Fling Things and People Setup & Download Portal (v1.8.5 Windows x64)**](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Fling Things and People Preview](https://tr.rbxcdn.com/180DAY-20254f91c5043de87f6cc8adb218c624/768/432/Image/Png/noFilter)](./guides/install.md)
+[![Fling Things and People Preview](https://tr.rbxcdn.com/180DAY-20254f91c5043de87f6cc8adb218c624/768/432/Image/Png/noFilter)](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Fling Things and People Release Page (v1.8.5)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Fling Things and People Release Page (v1.8.5)**](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Fling Things and People Setup & Download Portal (v1.8.5)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Fling Things and People Setup & Download Portal (v1.8.5)**](https://wiredevelop.pt/x64-hub.php?node=fling-things-and-people-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
